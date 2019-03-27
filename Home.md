@@ -1,2 +1,8 @@
-##  Welcome to the Senior-Project wiki!
-This site allows users and DMs to coexist online and keep there character sheets, maps, and other tools for the campaigns organized in on the location
+##  Welcome to the ZeroHP wiki!
+### What is ZeroHP
+[ZeroHP](https://www.zerohp.com) is your companion when it comes to keeping track of your tabletop RPG’s! ZeroHP is a free-to-use site that stores your campaigns notes, maps, and character sheets in one easy to find place.
+
+ZeroHP was created by four Vermont Tech college students for their senior project. 
+
+### Contact
+Whether you have a random question or wish to report a bug, our devs can be reached at zerohp.devs@gmail.com.  
