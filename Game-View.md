@@ -1,0 +1,1 @@
+Explination of the game view page, with detailed text on player vs GM dynamics.
