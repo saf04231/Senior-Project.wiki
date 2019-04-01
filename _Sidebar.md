@@ -1,7 +1,7 @@
 - [[Home]]
     - [Getting Started](https://github.com/saf04231/Senior-Project/wiki#how-to-get-started)
+    - [Contact](https://github.com/saf04231/Senior-Project/wiki#contact)
 - [[Components]]
     - [Character Sheet](https://github.com/saf04231/Senior-Project/wiki/Components#character-sheet)
     - [Game View](https://github.com/saf04231/Senior-Project/wiki/Components#game-view)
     - [Dice Roll](https://github.com/saf04231/Senior-Project/wiki/Components#dice-roll)
-- [[Contact]]
