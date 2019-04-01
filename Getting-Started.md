@@ -1,1 +1,0 @@
-Quick tutorial walking through each page of the site
