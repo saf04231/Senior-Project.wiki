@@ -1,6 +1,6 @@
 - [[Home]]
-    - [[Getting Started]]
+    - [Getting Started](https://github.com/saf04231/Senior-Project/wiki#how-to-get-started)
 - [[Tutorial]]
-    - [[Game View]]
-    - [[Rolling Dice]]
+    - [Game View]()
+    - [Rolling Dice]()
 - [[Contact]]
