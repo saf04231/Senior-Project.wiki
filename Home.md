@@ -4,5 +4,7 @@
 
 ZeroHP was created by four Vermont Tech college students for their senior project. 
 
+### How To Get Started
+
 ### Contact
 Whether you have a random question or wish to report a bug, our devs can be reached at zerohp.devs@gmail.com.  
