@@ -5,6 +5,11 @@
 ZeroHP was created by four Vermont Tech college students for their senior project. 
 
 ### How To Get Started
+Quick tutorial on how to start up a game. 
+1. log in or make an account
+2. make a character
+3. make a game 
+4. join a game 
 
 ### Contact
 Whether you have a random question or wish to report a bug, our devs can be reached at zerohp.devs@gmail.com.  
