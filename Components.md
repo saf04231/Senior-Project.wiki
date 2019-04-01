@@ -1,5 +1,3 @@
-# Components
-
 ## Character Sheets
 
 ## Game View
