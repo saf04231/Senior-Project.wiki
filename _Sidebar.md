@@ -1,2 +1,4 @@
 - [[Home]]
+- [[Game View]]
 - [[Rolling Dice]]
+- [[Contact]]
