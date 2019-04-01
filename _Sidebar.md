@@ -1,4 +1,6 @@
 - [[Home]]
-- [[Game View]]
-- [[Rolling Dice]]
+    - [[Getting Started]]
+- [[Tutorial]]
+    - [[Game View]]
+    - [[Rolling Dice]]
 - [[Contact]]
