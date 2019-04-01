@@ -1,6 +1,7 @@
 - [[Home]]
     - [Getting Started](https://github.com/saf04231/Senior-Project/wiki#how-to-get-started)
 - [[Components]]
-    - [Game View](https://github.com/saf04231/Senior-Project/wiki/#game-view)
-    - [Rolling Dice]()
+    - [Character Sheet](https://github.com/saf04231/Senior-Project/wiki/Components#character-sheet)
+    - [Game View](https://github.com/saf04231/Senior-Project/wiki/Components#game-view)
+    - [Dice Roll](https://github.com/saf04231/Senior-Project/wiki/Components#dice-roll)
 - [[Contact]]
