@@ -1,3 +1,5 @@
+## Game Lobby
+
 ## Character Sheets
 
 ## Game View
